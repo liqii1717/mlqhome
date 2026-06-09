@@ -185,7 +185,7 @@ export default function LocationDetailPage({ params }: PageProps) {
                 key={item.id}
                 className={`rounded-3xl border-2 p-6 transition ${
                   isLow
-                    ? 'border-rose-300 bg-rose-50/80 shadow-[0_12px_40px_rgba(251,207,202,0.4)] animate-pulse'
+                    ? 'border-rose-300 bg-rose-50/80 shadow-[0_12px_40px_rgba(251,207,202,0.4)] animate-breathe will-change-opacity'
                     : 'border-slate-800 bg-white'
                 }`}
               >

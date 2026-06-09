@@ -28,6 +28,20 @@ input {
   font: inherit;
 }
 
+.animate-breathe {
+  animation: breathe 2200ms ease-in-out infinite;
+  will-change: opacity;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.88;
+  }
+}
+
 ::-webkit-scrollbar {
   width: 10px;
 }
